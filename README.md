@@ -1,4 +1,4 @@
-![SAI BANNER](https://github.com/NoFilterA1/SAI_instructions/blob/main/banner.png)
+![SAI: ANALYZE, PROMPTOR, SAI](./banner.svg)
 
 # 🧠 SAI — Self Adaptive Intelligence
 
